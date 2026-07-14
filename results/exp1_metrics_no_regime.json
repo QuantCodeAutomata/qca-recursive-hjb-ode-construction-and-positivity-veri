@@ -1,0 +1,9 @@
+{
+  "min_phi": 1.0,
+  "max_bc_error": 0.0,
+  "truncation_inactive": true,
+  "max_hjb_residual": 0.0009503741299528023,
+  "controls_admissible": true,
+  "truncation_threshold_a": 0.4803947195761961,
+  "linear_lower_bound_min": 0.9607894391523922
+}

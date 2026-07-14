@@ -1,0 +1,4 @@
+,min_phi,max_bc_error,truncation_inactive,max_hjb_residual,controls_admissible,truncation_threshold_a,linear_lower_bound_min
+base,1.0,0.0,True,0.0009629158223505296,True,0.47673347957952084,0.9534669591590417
+no_contagion,1.0,0.0,True,0.0009629158223505296,True,0.47673347957952084,0.9534669591590417
+no_regime,1.0,0.0,True,0.0009503741299528023,True,0.4803947195761961,0.9607894391523922

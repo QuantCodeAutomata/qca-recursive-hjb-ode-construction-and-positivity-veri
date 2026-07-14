@@ -1,0 +1,2 @@
+,mean_utility_optimal,std_utility_optimal,mean_utility_riskless,std_utility_riskless,optimality_gap,verification_error,V_cand,J_hat,ci_lo,ci_hi,failed_paths_optimal,failed_paths_riskless,n_paths,dt
+base,-3.380408601929642,0.026650139315788576,-3.2971108389467734,0.0009297135173274224,-0.08329776298286884,-0.10461794106328703,-3.275790660866355,-3.380408601929642,-0.1568522141222326,-0.052383668004341466,0.0,0.0,200.0,0.05

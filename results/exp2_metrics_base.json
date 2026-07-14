@@ -1,0 +1,16 @@
+{
+  "mean_utility_optimal": -3.380408601929642,
+  "std_utility_optimal": 0.026650139315788576,
+  "mean_utility_riskless": -3.2971108389467734,
+  "std_utility_riskless": 0.0009297135173274224,
+  "optimality_gap": -0.08329776298286884,
+  "verification_error": -0.10461794106328703,
+  "V_cand": -3.275790660866355,
+  "J_hat": -3.380408601929642,
+  "ci_lo": -0.1568522141222326,
+  "ci_hi": -0.052383668004341466,
+  "failed_paths_optimal": 0,
+  "failed_paths_riskless": 0,
+  "n_paths": 200,
+  "dt": 0.05
+}
